@@ -1,0 +1,5 @@
+# Use Python 3.11 or newer; 3.12/3.13 are good choices for this project.
+streamlit>=1.54,<2
+scikit-learn==1.8.0
+pandas>=2.2,<3
+numpy>=1.24,<3
