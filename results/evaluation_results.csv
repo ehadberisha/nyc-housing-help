@@ -1,0 +1,16 @@
+query_id,query,expected_resource_ids,notes,returned_resource_ids,returned_titles,similarity_scores,hit_at_1,hit_at_3,abstained
+T01,Our radiator stays cold and the bedroom is freezing even at night.,R01|R02,Heating paraphrase,R01|R02,Heat or Hot Water Complaint in a Residential Building | Heat and Hot Water Information,0.2760|0.1238,1,1,0
+T02,The shower only gives cold water and never hot water.,R01|R02|R04,Missing hot water,R01|R02|R04,"Heat or Hot Water Complaint in a Residential Building | Heat and Hot Water Information | No Water, Low Water Pressure, or Water Temperature Complaint",0.4748|0.3786|0.3203,1,1,0
+T03,A wet patch on my ceiling keeps dripping onto the floor.,R03,Leak description,R03,Water Leak in a Building,0.2108,1,1,0
+T04,The faucet runs but the water pressure is very weak.,R04,Water pressure,R04,"No Water, Low Water Pressure, or Water Temperature Complaint",0.3788,1,1,0
+T05,I have black spots and a musty smell around the bathroom wall.,R09|R12,Everyday mold description,R12|R09,"Mold: Identification, Moisture and Prevention | Mold Complaint",0.3060|0.1466,1,1,0
+T06,Cockroaches keep showing up around my kitchen cabinets.,R08|R13,Pest description,R13,Residential Pest Complaint,0.2560,1,1,0
+T07,There are rat droppings in the basement.,R20,Rodents,R20,Rat or Mouse Complaint,0.3687,1,1,0
+T08,I found bed bugs along the mattress seam.,R10|R11|R13,Bedbug description,R10|R11,Bedbugs: Tenant and Owner Information | Bedbugs: Identification and Prevention,0.4034|0.3327,1,1,0
+T09,Two outlets are defective and the lights keep flickering.,R05,Electrical problem,R05,Electrical Complaint,0.2602,1,1,0
+T10,The toilet will not flush and the sink drain is clogged.,R06,Plumbing fixture repair,R06,Apartment Maintenance Complaint,0.3462,1,1,0
+T11,Paint is peeling off the window frame in my child's room.,R14,Paint safety information,R14|R16,Lead-Based Paint | Window Guards,0.2919|0.1591,1,1,0
+T12,There is no smoke detector in the bedroom.,R15,Missing detector,R15|R01,"Smoke, Carbon Monoxide, and Natural Gas Detectors | Heat or Hot Water Complaint in a Residential Building",0.3163|0.1301,1,1,0
+T13,Our hallway door stays open instead of latching on its own.,R17,Self-closing door,R17,Self-Closing Doors,0.4288,1,1,0
+T14,The super has ignored several requests to fix things. How do I file a complaint?,R07|R19,Repair process,R07,Report a Quality or Safety Issue,0.1494,1,1,0
+T15,Something furry and dark keeps growing above the shower after I wipe it away.,R09|R12,Hard paraphrase with little direct vocabulary,,,,0,0,1
