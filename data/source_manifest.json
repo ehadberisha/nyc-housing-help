@@ -1,0 +1,129 @@
+{
+  "reviewed_on": "2026-11-08",
+  "resource_count": 20,
+  "collection_sha256": "75aa34ccee3419c9b672438eaba94a9561148441935bf8997ede5a05faee8acf",
+  "method": "Official pages retrieved and read through web browsing. Entries are concise original paraphrases; editorial search phrases were added separately. No mass scraping, full-text copying, or user-submitted data.",
+  "authorship": "See the project README for how the resource text was prepared. This is a student project with no NYC endorsement.",
+  "sources": [
+    {
+      "resource_id": "R01",
+      "title": "Heat or Hot Water Complaint in a Residential Building",
+      "url": "https://portal.311.nyc.gov/article/?kanumber=KA-01036",
+      "sections_reviewed": "Residential Heat and Hot Water Requirements; Heat or Hot Water Complaint Apartment"
+    },
+    {
+      "resource_id": "R02",
+      "title": "Heat and Hot Water Information",
+      "url": "https://www.nyc.gov/site/hpd/services-and-information/heat-and-hot-water-information.page",
+      "sections_reviewed": "Heat and Hot Water; Complaints"
+    },
+    {
+      "resource_id": "R03",
+      "title": "Water Leak in a Building",
+      "url": "https://portal.311.nyc.gov/article/?kanumber=KA-01509",
+      "sections_reviewed": "Apartment Water Leak"
+    },
+    {
+      "resource_id": "R04",
+      "title": "No Water, Low Water Pressure, or Water Temperature Complaint",
+      "url": "https://portal.311.nyc.gov/article/?kanumber=KA-01405",
+      "sections_reviewed": "Tenants Apartment Only; Tenants Building-Wide"
+    },
+    {
+      "resource_id": "R05",
+      "title": "Electrical Complaint",
+      "url": "https://portal.311.nyc.gov/article/?kanumber=KA-01048",
+      "sections_reviewed": "Electrical Complaint in Apartment; Defective or Exposed Electrical Wiring"
+    },
+    {
+      "resource_id": "R06",
+      "title": "Apartment Maintenance Complaint",
+      "url": "https://portal.311.nyc.gov/article/?kanumber=KA-01074",
+      "sections_reviewed": "Apartment Maintenance Complaint; Public Area Maintenance Complaint"
+    },
+    {
+      "resource_id": "R07",
+      "title": "Report a Quality or Safety Issue",
+      "url": "https://www.nyc.gov/site/hpd/services-and-information/report-a-maintenance-issue.page",
+      "sections_reviewed": "How to File a Complaint; What Happens Next"
+    },
+    {
+      "resource_id": "R08",
+      "title": "Indoor Allergen Hazards: Mold, Mice, Roaches and Rats",
+      "url": "https://www.nyc.gov/site/hpd/services-and-information/indoor-allergen-hazards-mold-and-pests.page",
+      "sections_reviewed": "Indoor Allergen Hazards; Tenant Responsibilities"
+    },
+    {
+      "resource_id": "R09",
+      "title": "Mold Complaint",
+      "url": "https://portal.311.nyc.gov/article/?kanumber=KA-02262",
+      "sections_reviewed": "Apartment or Residential Rental Building"
+    },
+    {
+      "resource_id": "R10",
+      "title": "Bedbugs: Tenant and Owner Information",
+      "url": "https://www.nyc.gov/site/hpd/services-and-information/bedbugs.page",
+      "sections_reviewed": "Tenant Responsibilities; Complaints"
+    },
+    {
+      "resource_id": "R11",
+      "title": "Bedbugs: Identification and Prevention",
+      "url": "https://www.nyc.gov/site/doh/health/health-topics/bedbugs.page",
+      "sections_reviewed": "Bedbugs; Prevention; Removal"
+    },
+    {
+      "resource_id": "R12",
+      "title": "Mold: Identification, Moisture and Prevention",
+      "url": "https://www.nyc.gov/site/doh/health/health-topics/mold.page",
+      "sections_reviewed": "Identifying Mold; Mold Prevention and Removal"
+    },
+    {
+      "resource_id": "R13",
+      "title": "Residential Pest Complaint",
+      "url": "https://portal.311.nyc.gov/article/?kanumber=KA-02278",
+      "sections_reviewed": "Pests in Apartment; Pests in Public Area of Residential Building"
+    },
+    {
+      "resource_id": "R14",
+      "title": "Lead-Based Paint",
+      "url": "https://www.nyc.gov/site/hpd/services-and-information/lead-based-paint.page",
+      "sections_reviewed": "Lead-Based Paint; Tenant Responsibilities"
+    },
+    {
+      "resource_id": "R15",
+      "title": "Smoke, Carbon Monoxide, and Natural Gas Detectors",
+      "url": "https://www.nyc.gov/site/hpd/services-and-information/detectors.page",
+      "sections_reviewed": "Required Detectors; Tenant Responsibilities"
+    },
+    {
+      "resource_id": "R16",
+      "title": "Window Guards",
+      "url": "https://www.nyc.gov/site/hpd/services-and-information/window-guards.page",
+      "sections_reviewed": "Tenants' Rights and Responsibilities"
+    },
+    {
+      "resource_id": "R17",
+      "title": "Self-Closing Doors",
+      "url": "https://www.nyc.gov/site/hpd/services-and-information/self-closing-doors.page",
+      "sections_reviewed": "How to Make Sure Self-Closing Doors Are Operating Properly; Tenant Responsibilities"
+    },
+    {
+      "resource_id": "R18",
+      "title": "Keeping Homes Fire Safe",
+      "url": "https://www.nyc.gov/site/hpd/services-and-information/fire-safety.page",
+      "sections_reviewed": "Keeping Homes Fire Safe; Have a Fire Safety Plan"
+    },
+    {
+      "resource_id": "R19",
+      "title": "Tenants' Rights and Responsibilities",
+      "url": "https://www.nyc.gov/site/hpd/services-and-information/tenants-rights-and-responsibilities.page",
+      "sections_reviewed": "Tenants' Rights and Responsibilities; repairs and maintenance guidance"
+    },
+    {
+      "resource_id": "R20",
+      "title": "Rat or Mouse Complaint",
+      "url": "https://portal.311.nyc.gov/article/?kanumber=KA-01107",
+      "sections_reviewed": "Residential Property; Indoors; Outdoors"
+    }
+  ]
+}
