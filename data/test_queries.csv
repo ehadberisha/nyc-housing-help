@@ -1,0 +1,16 @@
+query_id,query,expected_resource_ids,notes
+T01,"Our radiator stays cold and the bedroom is freezing even at night.",R01|R02,Heating paraphrase
+T02,"The shower only gives cold water and never hot water.",R01|R02|R04,Missing hot water
+T03,"A wet patch on my ceiling keeps dripping onto the floor.",R03,Leak description
+T04,"The faucet runs but the water pressure is very weak.",R04,Water pressure
+T05,"I have black spots and a musty smell around the bathroom wall.",R09|R12,Everyday mold description
+T06,"Cockroaches keep showing up around my kitchen cabinets.",R08|R13,Pest description
+T07,"There are rat droppings in the basement.",R20,Rodents
+T08,"I found bed bugs along the mattress seam.",R10|R11|R13,Bedbug description
+T09,"Two outlets are defective and the lights keep flickering.",R05,Electrical problem
+T10,"The toilet will not flush and the sink drain is clogged.",R06,Plumbing fixture repair
+T11,"Paint is peeling off the window frame in my child's room.",R14,Paint safety information
+T12,"There is no smoke detector in the bedroom.",R15,Missing detector
+T13,"Our hallway door stays open instead of latching on its own.",R17,Self-closing door
+T14,"The super has ignored several requests to fix things. How do I file a complaint?",R07|R19,Repair process
+T15,"Something furry and dark keeps growing above the shower after I wipe it away.",R09|R12,Hard paraphrase with little direct vocabulary
