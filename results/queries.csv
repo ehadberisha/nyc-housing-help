@@ -1,0 +1,109 @@
+Set,Method,Query,Expected,Returned
+Midterm,Keywords,Our radiator stays cold and the bedroom is freezing even at night.,R01|R02,R01 | R02 | R17
+Midterm,Keywords,The shower only gives cold water and never hot water.,R01|R02|R04,R01 | R02 | R04
+Midterm,Keywords,A wet patch on my ceiling keeps dripping onto the floor.,R03,R03 | R06 | R09
+Midterm,Keywords,The faucet runs but the water pressure is very weak.,R04,R04 | R01 | R02
+Midterm,Keywords,I have black spots and a musty smell around the bathroom wall.,R09|R12,R12 | R09 | R03
+Midterm,Keywords,Cockroaches keep showing up around my kitchen cabinets.,R08|R13,R13 | R08
+Midterm,Keywords,There are rat droppings in the basement.,R20,R20
+Midterm,Keywords,I found bed bugs along the mattress seam.,R10|R11|R13,R10 | R11 | R13
+Midterm,Keywords,Two outlets are defective and the lights keep flickering.,R05,R05
+Midterm,Keywords,The toilet will not flush and the sink drain is clogged.,R06,R06 | R09 | R01
+Midterm,Keywords,Paint is peeling off the window frame in my child's room.,R14,R14 | R16 | R02
+Midterm,Keywords,There is no smoke detector in the bedroom.,R15,R01 | R15 | R04
+Midterm,Keywords,Our hallway door stays open instead of latching on its own.,R17,R17 | R18
+Midterm,Keywords,The super has ignored several requests to fix things. How do I file a complaint?,R07|R19,R07 | R01 | R04
+Midterm,Keywords,Something furry and dark keeps growing above the shower after I wipe it away.,R09|R12,R01 | R04 | R12
+Midterm,TF-IDF 0.05,Our radiator stays cold and the bedroom is freezing even at night.,R01|R02,R01 | R02 | R17
+Midterm,TF-IDF 0.05,The shower only gives cold water and never hot water.,R01|R02|R04,R01 | R02 | R04
+Midterm,TF-IDF 0.05,A wet patch on my ceiling keeps dripping onto the floor.,R03,R03 | R12 | R09
+Midterm,TF-IDF 0.05,The faucet runs but the water pressure is very weak.,R04,R04 | R01 | R02
+Midterm,TF-IDF 0.05,I have black spots and a musty smell around the bathroom wall.,R09|R12,R12 | R09 | R03
+Midterm,TF-IDF 0.05,Cockroaches keep showing up around my kitchen cabinets.,R08|R13,R13 | R08
+Midterm,TF-IDF 0.05,There are rat droppings in the basement.,R20,R20
+Midterm,TF-IDF 0.05,I found bed bugs along the mattress seam.,R10|R11|R13,R10 | R11
+Midterm,TF-IDF 0.05,Two outlets are defective and the lights keep flickering.,R05,R05
+Midterm,TF-IDF 0.05,The toilet will not flush and the sink drain is clogged.,R06,R06 | R09
+Midterm,TF-IDF 0.05,Paint is peeling off the window frame in my child's room.,R14,R14 | R16 | R02
+Midterm,TF-IDF 0.05,There is no smoke detector in the bedroom.,R15,R15 | R01 | R04
+Midterm,TF-IDF 0.05,Our hallway door stays open instead of latching on its own.,R17,R17
+Midterm,TF-IDF 0.05,The super has ignored several requests to fix things. How do I file a complaint?,R07|R19,R07 | R19 | R16
+Midterm,TF-IDF 0.05,Something furry and dark keeps growing above the shower after I wipe it away.,R09|R12,R12 | R01 | R04
+Midterm,TF-IDF 0.10,Our radiator stays cold and the bedroom is freezing even at night.,R01|R02,R01 | R02
+Midterm,TF-IDF 0.10,The shower only gives cold water and never hot water.,R01|R02|R04,R01 | R02 | R04
+Midterm,TF-IDF 0.10,A wet patch on my ceiling keeps dripping onto the floor.,R03,R03
+Midterm,TF-IDF 0.10,The faucet runs but the water pressure is very weak.,R04,R04
+Midterm,TF-IDF 0.10,I have black spots and a musty smell around the bathroom wall.,R09|R12,R12 | R09
+Midterm,TF-IDF 0.10,Cockroaches keep showing up around my kitchen cabinets.,R08|R13,R13
+Midterm,TF-IDF 0.10,There are rat droppings in the basement.,R20,R20
+Midterm,TF-IDF 0.10,I found bed bugs along the mattress seam.,R10|R11|R13,R10 | R11
+Midterm,TF-IDF 0.10,Two outlets are defective and the lights keep flickering.,R05,R05
+Midterm,TF-IDF 0.10,The toilet will not flush and the sink drain is clogged.,R06,R06
+Midterm,TF-IDF 0.10,Paint is peeling off the window frame in my child's room.,R14,R14 | R16
+Midterm,TF-IDF 0.10,There is no smoke detector in the bedroom.,R15,R15 | R01
+Midterm,TF-IDF 0.10,Our hallway door stays open instead of latching on its own.,R17,R17
+Midterm,TF-IDF 0.10,The super has ignored several requests to fix things. How do I file a complaint?,R07|R19,R07
+Midterm,TF-IDF 0.10,Something furry and dark keeps growing above the shower after I wipe it away.,R09|R12,No match
+Midterm,TF-IDF 0.15,Our radiator stays cold and the bedroom is freezing even at night.,R01|R02,R01
+Midterm,TF-IDF 0.15,The shower only gives cold water and never hot water.,R01|R02|R04,R01 | R02 | R04
+Midterm,TF-IDF 0.15,A wet patch on my ceiling keeps dripping onto the floor.,R03,R03
+Midterm,TF-IDF 0.15,The faucet runs but the water pressure is very weak.,R04,R04
+Midterm,TF-IDF 0.15,I have black spots and a musty smell around the bathroom wall.,R09|R12,R12
+Midterm,TF-IDF 0.15,Cockroaches keep showing up around my kitchen cabinets.,R08|R13,R13
+Midterm,TF-IDF 0.15,There are rat droppings in the basement.,R20,R20
+Midterm,TF-IDF 0.15,I found bed bugs along the mattress seam.,R10|R11|R13,R10 | R11
+Midterm,TF-IDF 0.15,Two outlets are defective and the lights keep flickering.,R05,R05
+Midterm,TF-IDF 0.15,The toilet will not flush and the sink drain is clogged.,R06,R06
+Midterm,TF-IDF 0.15,Paint is peeling off the window frame in my child's room.,R14,R14 | R16
+Midterm,TF-IDF 0.15,There is no smoke detector in the bedroom.,R15,R15
+Midterm,TF-IDF 0.15,Our hallway door stays open instead of latching on its own.,R17,R17
+Midterm,TF-IDF 0.15,The super has ignored several requests to fix things. How do I file a complaint?,R07|R19,No match
+Midterm,TF-IDF 0.15,Something furry and dark keeps growing above the shower after I wipe it away.,R09|R12,No match
+New,Keywords,Who do I call if my apartment never gets above 60 degrees on a January afternoon?,R01|R02,No match
+New,Keywords,How do I get a slow but steady drip from my bathroom ceiling fixed?,R03,R03 | R09
+New,Keywords,Why is the water barely trickling out of every faucet in my apartment?,R04,R04 | R01 | R02
+New,Keywords,Can I make my landlord fix a bedroom outlet that stopped working when all the others are fine?,R05,R01 | R05 | R02
+New,Keywords,"My apartment door shuts but the deadbolt won't turn, so how do I get it fixed?",R06,R17
+New,Keywords,What can I do about mold that keeps coming back on my damp bathroom wall?,R08|R09|R12,R03 | R09 | R12
+New,Keywords,How do I report roaches in my kitchen if the super just keeps giving me traps?,R08|R13,R07 | R13 | R08
+New,Keywords,Could the tiny dark spots along my mattress seams and the bites I wake up with be bedbugs?,R10|R11|R13,R10 | R11 | R03
+New,Keywords,Who's responsible for the paint flaking off my living room walls?,R14,R14 | R02 | R12
+New,Keywords,Is my landlord supposed to install a smoke detector if my apartment doesn't have one?,R15,R15 | R02 | R07
+New,Keywords,Can I get window guards installed if my six-year-old lives with me and none of our windows have them?,R16,R06 | R14 | R16
+New,Keywords,Who do I tell if my apartment door stays wide open when I let go instead of swinging shut?,R17,R17 | R04
+New,TF-IDF 0.05,Who do I call if my apartment never gets above 60 degrees on a January afternoon?,R01|R02,No match
+New,TF-IDF 0.05,How do I get a slow but steady drip from my bathroom ceiling fixed?,R03,R09 | R03
+New,TF-IDF 0.05,Why is the water barely trickling out of every faucet in my apartment?,R04,R04 | R01 | R02
+New,TF-IDF 0.05,Can I make my landlord fix a bedroom outlet that stopped working when all the others are fine?,R05,R01 | R05 | R19
+New,TF-IDF 0.05,"My apartment door shuts but the deadbolt won't turn, so how do I get it fixed?",R06,R17
+New,TF-IDF 0.05,What can I do about mold that keeps coming back on my damp bathroom wall?,R08|R09|R12,R09 | R12 | R03
+New,TF-IDF 0.05,How do I report roaches in my kitchen if the super just keeps giving me traps?,R08|R13,R13 | R07 | R08
+New,TF-IDF 0.05,Could the tiny dark spots along my mattress seams and the bites I wake up with be bedbugs?,R10|R11|R13,R10 | R11 | R12
+New,TF-IDF 0.05,Who's responsible for the paint flaking off my living room walls?,R14,R14 | R02 | R12
+New,TF-IDF 0.05,Is my landlord supposed to install a smoke detector if my apartment doesn't have one?,R15,R15 | R19
+New,TF-IDF 0.05,Can I get window guards installed if my six-year-old lives with me and none of our windows have them?,R16,R16 | R06 | R14
+New,TF-IDF 0.05,Who do I tell if my apartment door stays wide open when I let go instead of swinging shut?,R17,R17
+New,TF-IDF 0.10,Who do I call if my apartment never gets above 60 degrees on a January afternoon?,R01|R02,No match
+New,TF-IDF 0.10,How do I get a slow but steady drip from my bathroom ceiling fixed?,R03,R09 | R03
+New,TF-IDF 0.10,Why is the water barely trickling out of every faucet in my apartment?,R04,R04 | R01 | R02
+New,TF-IDF 0.10,Can I make my landlord fix a bedroom outlet that stopped working when all the others are fine?,R05,R01 | R05
+New,TF-IDF 0.10,"My apartment door shuts but the deadbolt won't turn, so how do I get it fixed?",R06,R17
+New,TF-IDF 0.10,What can I do about mold that keeps coming back on my damp bathroom wall?,R08|R09|R12,R09 | R12 | R03
+New,TF-IDF 0.10,How do I report roaches in my kitchen if the super just keeps giving me traps?,R08|R13,R13 | R07
+New,TF-IDF 0.10,Could the tiny dark spots along my mattress seams and the bites I wake up with be bedbugs?,R10|R11|R13,R10 | R11
+New,TF-IDF 0.10,Who's responsible for the paint flaking off my living room walls?,R14,R14
+New,TF-IDF 0.10,Is my landlord supposed to install a smoke detector if my apartment doesn't have one?,R15,R15
+New,TF-IDF 0.10,Can I get window guards installed if my six-year-old lives with me and none of our windows have them?,R16,R16
+New,TF-IDF 0.10,Who do I tell if my apartment door stays wide open when I let go instead of swinging shut?,R17,R17
+New,TF-IDF 0.15,Who do I call if my apartment never gets above 60 degrees on a January afternoon?,R01|R02,No match
+New,TF-IDF 0.15,How do I get a slow but steady drip from my bathroom ceiling fixed?,R03,R09
+New,TF-IDF 0.15,Why is the water barely trickling out of every faucet in my apartment?,R04,R04
+New,TF-IDF 0.15,Can I make my landlord fix a bedroom outlet that stopped working when all the others are fine?,R05,No match
+New,TF-IDF 0.15,"My apartment door shuts but the deadbolt won't turn, so how do I get it fixed?",R06,R17
+New,TF-IDF 0.15,What can I do about mold that keeps coming back on my damp bathroom wall?,R08|R09|R12,R09 | R12
+New,TF-IDF 0.15,How do I report roaches in my kitchen if the super just keeps giving me traps?,R08|R13,R13 | R07
+New,TF-IDF 0.15,Could the tiny dark spots along my mattress seams and the bites I wake up with be bedbugs?,R10|R11|R13,R10 | R11
+New,TF-IDF 0.15,Who's responsible for the paint flaking off my living room walls?,R14,R14
+New,TF-IDF 0.15,Is my landlord supposed to install a smoke detector if my apartment doesn't have one?,R15,R15
+New,TF-IDF 0.15,Can I get window guards installed if my six-year-old lives with me and none of our windows have them?,R16,R16
+New,TF-IDF 0.15,Who do I tell if my apartment door stays wide open when I let go instead of swinging shut?,R17,R17
